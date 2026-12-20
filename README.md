@@ -34,8 +34,8 @@
 Відкрийте термінал (або PowerShell / VS Code Terminal) і виконайте:
 
 ```
-git clone https://github.com/sofiazubchuk/3dcnn-drone-ir.git
-cd 3dcnn-drone-ir
+git clone https://github.com/sofiazubchuk/Zubchuk.git
+cd Zubchuk
 ```
 
 ### Варіант 2. Без Git (ZIP-архів)
